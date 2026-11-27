@@ -122,10 +122,8 @@ class InventarioElectronico(Inventario):
     # Sobrescritura del metodo mostrar_productos
     def mostrar_productos(self):
         print("\n===== INVENTARIO ESPECIALIZADO =====")
-
         # Reutilizamos el metodo de la clase padre
         super().mostrar_productos()
-
         self.mostrar_departamento()
 
 
